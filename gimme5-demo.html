@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimme 5 Game Web Application - Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ==================== General Reset ==================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1d1d1d;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background-color: #333;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #ffe8a1;
+        }
+
+        header p {
+            color: #bbb;
+            font-size: 1.2em;
+        }
+
+        /* ==================== Gallery Section ==================== */
+        #project-gallery {
+            padding: 50px 0;
+            background-color: #2c2c2c;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            justify-items: center;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* ==================== Footer Section ==================== */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+        }
+
+        footer p {
+            color: #bbb;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Gimme 5 Game Web Application</h1>
+        <p>Explore my Gimme 5 Game Demo</p>
+    </header>
+
+    <section id="project-gallery">
+        <div class="container">
+            <div class="gallery">
+                <img src="gimme1.jpg" alt="Gimme 5 Game Screenshot 1">
+                <img src="gimme2.png" alt="Gimme 5 Game Screenshot 2">
+                <img src="gimme3.png" alt="Gimme 5 Game Screenshot 3">
+                <img src="gimme4.jpg" alt="Gimme 5 Game Screenshot 4">
+                <img src="gimme6.jpg" alt="Gimme 5 Game Screenshot 5">
+                <img src="gimme7.jpg" alt="Gimme 5 Game Screenshot 6">
+                <!-- Add more images for the Gimme 5 game -->
+            </div>
+        </div>
+    </section>
+
+    
+</body>
+</html>

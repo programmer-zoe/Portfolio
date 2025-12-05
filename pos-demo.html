@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POS Inventory System - Demo</title>
+    <style>
+        /* ==================== RESET & BASE ==================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #666;
+        }
+
+        #project-gallery {
+            margin: 0 auto;
+            max-width: 1200px;
+            padding: 20px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: auto;
+            border: 3px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        @media screen and (max-width: 768px) {
+            .gallery img {
+                width: 100%;
+                max-width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>POS Inventory System</h1>
+        <p>Explore my POS Inventory System Demo</p>
+    </header>
+
+    <section id="project-gallery">
+        <div class="container">
+            <div class="gallery">
+                <img src="Login.png" alt="Login">
+                <img src="Dashboard.png" alt="Dashboard">
+                <img src="Role accessibility.png" alt="Role Accessibility">
+                <img src="product.png" alt="Product">
+                <img src="Stock.png" alt="Stock">
+                <img src="trading.png" alt="Trading">
+                <img src="forecasting.png" alt="Forecasting">
+                <!-- Add more images for the POS system -->
+            </div>
+        </div>
+    </section>
+</body>
+</html>
